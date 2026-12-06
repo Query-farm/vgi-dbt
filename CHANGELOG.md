@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.1 (2026-12-06)
+
+- Dependency updates:
+  - Bump the go group with 3 updates (#7)
+
 ## 0.1.3 (2026-11-16)
 
 - CI tooling (haybarn-unittest, lint helpers) runs on Python 3.14.
